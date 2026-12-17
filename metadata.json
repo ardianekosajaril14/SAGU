@@ -1,0 +1,6 @@
+{
+  "name": "SAGU - Sistem Administrasi Guru",
+  "description": "Satu Aplikasi, Semua Administrasi Guru. Platform digital terpadu untuk perencanaan, pelaksanaan, asesmen, pengolahan nilai, rapor, dan supervisi akademik guru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
